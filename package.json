@@ -29,8 +29,8 @@
     "node": ">=24 <26"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/better-sqlite3": "^7.6.13",
@@ -42,7 +42,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.3",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^6",
