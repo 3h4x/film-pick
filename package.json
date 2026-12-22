@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "better-sqlite3": "^12.11.1",
-    "next": "16.5.0",
+    "next": "16.5.1",
     "qrcode": "^1.5.4",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -31,7 +31,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4",
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^26",
@@ -40,11 +40,11 @@
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^9",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "tailwindcss": "^4",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6",
     "vitest": "^4.1.12"
   },
