@@ -1,5 +1,5 @@
 # tamtam inspected 2026-05-21
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS base
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS base
 
 # Install pnpm
 # Keep in sync with "packageManager" in package.json — the supply-chain settings
@@ -22,7 +22,7 @@ ENV NEXT_PUBLIC_APP_VERSION=$APP_VERSION
 RUN pnpm build
 
 # --- Runtime ---
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS runner
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
